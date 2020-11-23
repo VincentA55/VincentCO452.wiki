@@ -46,22 +46,22 @@ Once the basic menu is working then extend the menu to offer the following addit
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 101,<br/> Name = "Samsung Galaxy S10" | Product added | Product added | |
-| 02 | Add Product | id = 102,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 103,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 104,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 105,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "Google Pixel 5" | Error Message |  | |
-| 07 | Add Product<br/>(blank name) | id = 106,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 103| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 102,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 102,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 102,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 102,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 02 | Add Product | id = 102,<br/> Name = "Samsung Galaxy S20" | Product added |  Product added| |
+| 03 | Add Product | id = 103,<br/> Name = "Apple iPhone 11" | Product added | Product added | |
+| 04 | Add Product | id = 104,<br/> Name = "Apple iPhone 12" | Product added | Product added  | |
+| 05 | Add Product | id = 105,<br/> Name = "Motorola G9 Plus" | Product added | Product added | |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "Google Pixel 5" | Error Message | Error message but also adds the existing item again | |
+| 07 | Add Product<br/>(blank name) | id = 106,<br/> name = "" | Error Message | Creates a product with " " as the name | |
+| 08 | Remove Product | id = 103| Product removed | Product removed | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Error message + Exception occured | |
+| 10 | Print All Products | Print Chosen | 4 products listed | 5 products listed | |
+| 11 | Deliver Product | id = 102,<br/> amount = 8 | quantity = 8 | Amount increased by 8 | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -4 | Error Message | Error Message | |
+| 13 | Sell Product | id = 102,<br/> amount = 2 | quantity = 6 | Stock level becomes 6 | |   
+| 14 | Sell Product<br/>(> stock) | id = 102,<br/> amount = 10 | quantity = 0 | Error Message b/c stock too low | |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 102,<br/> quantity = -2 | Error Message |Error Message  | |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed |null  | Sometimes it works, other times it doesnt|
+| 17 | Low Stock | amount = 2 | 3 Products Listed | All products below 10 listed | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
