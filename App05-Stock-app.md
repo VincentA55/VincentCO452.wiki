@@ -37,7 +37,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 ### UML: Class Diagram (10 marks)
 
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App05%20Class%20Diagram.jpg)   
+![UML: Class Diagram](https://github.com/VincentA55/VincentCO452/blob/master/images/UMLdiagramApp05.png)   
 *The student must replace this UML diagram with their own class diagram!*
 ## Testing
 
