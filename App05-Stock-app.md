@@ -45,7 +45,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 *The student complete the following black box tests*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 101,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
+| 01 | Add Product | id = 101,<br/> Name = "Samsung Galaxy S10" | Product added | Product added | |
 | 02 | Add Product | id = 102,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
 | 03 | Add Product | id = 103,<br/> Name = "Apple iPhone 11" | Product added |  | |
 | 04 | Add Product | id = 104,<br/> Name = "Apple iPhone 12" | Product added |  | |
@@ -65,8 +65,8 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 1 to 7.txt](https://github.com/VincentA55/VincentCO452/blob/master/app05-stock/test1to7.txt)   
+[Tests 8 to 17.txt](https://github.com/VincentA55/VincentCO452/blob/master/app05-stock/tests8to17.txt)   
 
 ## Evaluation (10  Marks)
 
