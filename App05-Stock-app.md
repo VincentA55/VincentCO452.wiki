@@ -70,4 +70,8 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 ## Evaluation (10  Marks)
 
-*The student must write a simple evaluation which includes 5 suggested improvements*
+1. Make the text based UI more readable by including spaces after each result
+2. Have the program print the menu after it has completed each request
+3. Include a way to input multiple new products at the same time
+4. Include an option to set the stock level when a product is added
+5. When checking low stock, a user could define the level they want to check, instead of a set minimum amount
