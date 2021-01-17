@@ -20,7 +20,7 @@ The game prototype must include the following new features:-
 4. An increased set of recognised command words (minimum of 4 individually, 6 teams of 2, 8 teams of 3)
 5. A clear single objective.
 ## Example Zuul Rooms
-![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
+![Zuul Starting Rooms](https://github.com/VincentA55/App06ZuulBlueJ/blob/main/Images/roomdiagram.png)
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 *The student should add a use case diagram summarising the functionality of the game* 
